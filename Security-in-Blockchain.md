@@ -1,0 +1,1 @@
+Could it be a near-perfect system for exchanges of all types, or is there something we’re missing? As you might expect, there are some potential vulnerabilities with blockchain technology.
