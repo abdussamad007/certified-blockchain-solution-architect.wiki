@@ -1,1 +1,9 @@
+Blockchain is the distributed Ledger.Blockchain technology has been increasingly praised, promoted, and questioned by leaders of dozens of different industries. Blockchain is a versatile technology, capable of being used for many industries. Its most important feature calms some of the cybersecurity fears most consumers. However, there are issues with blockchain security that should be addressed.
+
 Could it be a near-perfect system for exchanges of all types, or is there something we’re missing? As you might expect, there are some potential vulnerabilities with blockchain technology.
+
+Blockchian is the distributed Ledger.It is a digital ledger that’s duplicated and distributed across thousands of individual computers. Thee are called “nodes.” Interactions between nodes collaboratively update this central ledger.
+
+Each user participate in the blochcian system through their public key and private key.These are two secure, cryptographic keys that allow limited interaction with the system. Let’s say two users agree on an exchange of currency like Bitcoin.One user can initiate the transaction with their public and private keys. The other user can use their keys to accept the transaction. Together, they can submit the transaction to the public P2P system.
+
+At this point, a section of the overall system checks the information in the transaction. This is to ensure that it agrees with all other prior information. In other words, if these fact-checking nodes agree that the initiating user doesn’t have the cryptocurrency they claim, then the transaction is denied. If the other nodes agree, then the transaction is accepted and it becomes a new “block” in the chain.
