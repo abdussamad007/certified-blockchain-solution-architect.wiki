@@ -34,7 +34,26 @@ The other way to identify a specific block is the block height. The is the posit
 
 A block height is not unique. Several blocks can compete for the same position in the case of a fork, like Bitcoin Cash for example. 
 
+
 **Centralized System**
+In an organization, computers are connected to each other which make a network. In the network, various tasks are completed by different computers and data is shared among computers. Every computer is controlled by different methods and different ways of processing are done on the network. On the network, some computers have high processing power as compared to others.
 
+In centralized processing, one or more terminals are connected to a single processor. Note that terminal is the combination of mouse, keyboard, and screen. In-library there is one processor attached to different terminals and library users can search any book from the terminal (mouse, keyboard, and screen). In centralized processing all the terminals are controlled by a single processor (CPU) and any command can be fulfilled by a single processor and this type of network is called **centralized network.**
 
+In decentralized processing, there are different CPU connected on the network and each processor can do its job independent of each other. For example, in a Net cafe, all computers can perform their own tasks. This type of network is called **decentralized network.**
 
+Another type of processing also exists named distributed processing. In this type of processing different CPU are connected to the network and are controlled by single CPU. For example in air reservation system there exists different terminals and processing is done from many locations and all the computers are controlled by the single main processor. This type of network is called **distributed network.**
+
+I want to highlight some points where these three majorly differ.
+
+   ** Points of Failure / Maintenance :** Centralized systems are easy to maintain as there is only a single point of failure. Decentralized have more but still finite. Distributed systems are the most difficult to maintain.
+    Fault Tolerance / Stability : Centralized can be highly unstable. Kill the leader and there will be chaos. Kill the leader for a decentralized system and you will have many decentralized systems. Distributed systems are very stable and a single failure doesn’t do much harm.
+    **Scalability / Max Population :** Centralized — low scalability, Decentralized — Moderate, Distributed — Infinite.
+    **Ease of development / Creation :** Centralized systems can be created really fast, you pick up a framework and apply it everywhere. For Decentralized and Distributed, you have to first work out the lower level details like resource sharing (trade) and communications (transport).
+    **Evolution / Diversity : **Since centralized systems follow a single framework, they don’t have diversity and evolve slowly. But for Decentralized and Distributed systems, once the basic infrastructure is in place, evolution is tremendous.
+
+Some Suggestions
+
+    * If you want to grow fast and scale is not a concern, go for centralized.
+    * If you are solving a problem of scale and not in hurry, choose distributed. If in hurry, choose decentralized.
+    * If you have a strong leader, choose centralized. But if you have good managers, then choose decentralized and if you have a lot of individual contributors, then choose distributed.
