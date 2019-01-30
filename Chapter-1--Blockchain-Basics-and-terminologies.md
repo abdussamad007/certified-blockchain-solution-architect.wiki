@@ -16,5 +16,5 @@ Various fields of **header metadata** is given below:
     The current time. Always handy. 
 **Target (Also called Nonce)**
     A value (Nonce) that miners work (called the puzzle, the high end computing is required just to find this Nonce) with to try and add candidate block to the blockchain. It is set by the bitcoin network, and will make more sense in a moment. 
-
+![Blockchain structure](https://github.com/abdussamad007/certified-blockchain-solution-architect/blob/master/06-block_nonce_success.png)
 
